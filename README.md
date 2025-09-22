@@ -7,5 +7,3 @@ This project is a **simple AI agent** built using **Python + Gemini API** with a
 - Interactive web UI powered by Chainlit
 - Saves chat history to `data.json`
 - Agent-style wrapper for LLM
-
-# Project Structure
